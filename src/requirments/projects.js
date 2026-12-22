@@ -14,6 +14,7 @@ export const projects = [
       "Built separate React Native applications for users and drivers with a React.js Admin panel.",
       "Developed REST APIs for authentication, ride booking, driver operations, ratings, notifications, payments and transactions.",
       "Implemented RBAC, driver verification, real-time location tracking, route mapping, ride lifecycle management and in-app chat.",
+      "Addressed MongoDB performance bottlenecks and API slowdowns in YouCab Tranvia caused by frequent driver-location updates, especially when multiple drivers were online. Implemented Redis to manage live driver locations and active-ride location history, and used WebSockets to broadcast real-time location updates directly to users. During active rides, stored location updates in Redis every 60 seconds and saved the complete trip location history as an array in MongoDB after ride completion or cancellation for user safety and trip verification. Reduced active-ride MongoDB write operations from 30 to 1 per 30-minute ride (96.67% reduction) and reduced database workload during live driver tracking.",
       "Participated in client requirements and supported production deployment with DevOps.",
     ],
     metrics: [
@@ -29,10 +30,15 @@ export const projects = [
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     role: "Led 5 developers",
     bullets: [
-      "Developed User, Seller, Delivery and Admin panels with role-based workflows.",
-      "Developed REST APIs for user, seller, delivery, product and order management; integrated cash and online payments.",
-      "Built reusable React components and applied code splitting, reducing application load time by 25–30%.",
-      "Analyzed requirements, participated in client calls and demos, translated requirements into technical tasks and supported deployment/cloud setup.",
+     "Developed User, Seller, Delivery, and Admin panels using React.js, React Hooks, and Redux, implementing role-based access and workflows.",
+
+"Developed REST APIs using Node.js and Express.js for user, seller, delivery, product, and order management, integrating cash and online payment methods.",
+
+"Improved frontend performance using reusable React components, React Hooks, lazy loading, and code splitting, reducing bundle size and application load time by 25–30%.",
+
+"Migrated the backend from a monolithic architecture to 5 independent Node.js microservices (Buyer, Product, Order, Seller, and Delivery), each with a dedicated MongoDB database, improving fault isolation, service independence, and scalability.",
+
+"Analysed client requirements, participated in client calls and project demonstrations, translated business requirements into technical tasks, and supported deployment and cloud setup.",
     ],
     metrics: [["Application load", "Improved", "25–30% reduction"]],
   },
@@ -56,11 +62,16 @@ export const projects = [
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Web3", "Jest"],
     role: "Led 8+ developers",
     bullets: [
-      "Customized and extended a reusable NFT Marketplace platform across 10+ client implementations.",
-      "Developed NFT minting, buying, selling, renting, favorites and in-app chat, plus Admin features for users, NFTs, ownership, transactions and rentals.",
-      "Integrated deployed smart contracts using React.js/Web3 and handled contract responses through the application layer.",
-      "Participated in client calls, requirement analysis, demos, development coordination and DevOps-supported production deployment.",
-    ],
+		"Customized and extended a reusable NFT Marketplace platform across 10+ client implementations, adapting features and workflows to individual client requirements.",
+
+"Developed NFT features including minting, buying, selling, renting, favorites, and in-app chat, along with Admin functionalities for user, NFT, ownership, transaction, and rental management.",
+
+"Integrated deployed smart contracts using React.js and Web3.js, handling blockchain contract interactions and responses through the application layer.",
+
+"Implemented Redux for state management, React Hooks, and custom Hooks to manage application state, reuse business logic, and improve component maintainability.",
+
+"Optimized frontend performance using reusable components, lazy loading, and code splitting, reducing application bundle size and improving page load performance. Participated in client calls, requirement analysis, project demonstrations, development coordination, and DevOps-supported production deployments.",
+          ],
     metrics: [
       ["React bundle", "15 MB → 10 MB", "~33% reduction"],
       ["Code size", "Reduced", "30% reduction"],
