@@ -1,12 +1,12 @@
 export const skills = {
-  Languages: ["JavaScript","HTML5", "CSS3"],
-  "Frontend & Mobile": ["React.js","React Native", "Web3"],
-  Backend: ["Node.js", "Express.js", "REST APIs", "JWT", "RBAC"],
-  Database: [ "MongoDB", "Mongoose", "MySQL", "PostgreSQL"],
-  Testing: ["Jest", "API Testing", "Supertest" , "Postman"],
+  "Frontend": ["React.js","React Native", "JavaScript","HTML5", "CSS3"],
+  Backend: ["Node.js", "Express.js", "REST APIs", "Microservices", "WebSockets"],
+  "Database & Caching": [ "MongoDB", "Redis"],
+  Testing: ["Jest", "Supertest" , "Postman"],
+ 
   "DevOps & Cloud": [
-    "AWS",
-    "CI/CD",
+    "AWS EC2",    "ALB",    "Auto Scaling",    "CloudWatch",
+    "CI/CD", "Linux",
     "PM2",
     "Vercel",
     "Render",
