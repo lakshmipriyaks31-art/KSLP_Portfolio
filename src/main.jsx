@@ -63,7 +63,7 @@ function App() {
           </h1>
           <h3>Senior Software Developer · MERN · Node.js · React.js</h3>
           <p className="lead">
-            4.7+ years building full-stack applications, scalable REST APIs,
+            4+ years building full-stack applications, scalable REST APIs,
             reusable platforms and production applications.
           </p>
           <div className="buttons">
@@ -100,13 +100,13 @@ function App() {
             <i />
           </div>
           <pre>
-            {`const developer = {\n  experience: "4.7+ years",\n  focus: ["MERN", "Node.js", "React.js"],\n  leadership: "8–10 developers",\n  clients: "10+ implementations",\n  approach: "build · optimize · deliver"\n};`}
+            {`const developer = {\n  experience: "4+ years",\n  focus: ["MERN", "Node.js", "React.js"],\n  leadership: "8–10 developers",\n  clients: "10+ implementations",\n  approach: "build · optimize · deliver"\n};`}
           </pre>
         </div>
       </section>
       <section className="stats">
         {[
-          ["4.7+", "Years Experience"],
+          ["4", "Years Experience"],
           ["Upto 10", "Developers Led"],
           ["13+", "Projects Delivered"],
           ["35%", "API Latency Reduction"],
@@ -126,7 +126,7 @@ function App() {
           </h2>
           <div className="copy">
             <p>
-             Senior Software Developer with 4.7+ years of experience in 
+             Senior Software Developer with 4+ years of experience in 
              full-stack JavaScript development (MERN),specializing in React.js, 
              React Native, Node.js, Express.js, and MongoDB.
             </p>
@@ -169,32 +169,30 @@ function App() {
             </div>
             <ul>
               <li>
-              Built scalable MERN applications using JavaScript, React.js, Node.js, Express.js, and MongoDB across taxi booking, food delivery, decentralized wallet, and NFT marketplace solutions for multiple client implementations and delivered 13+ projects.
-              </li>
+             Delivered 13+ full-stack applications across Youcab Tranvia taxi booking, Food delivery, decentralized wallets, and NFT marketplaces using JavaScript, React.js, React Native, Node.js, Express.js and MongoDB.
+ </li>
               <li>
-                Developed REST APIs with JWT authentication and RBAC for user, driver, product, order, payment, transaction, NFT, and blockchain workflows.
-              </li>
+              Developed YouCab Tranvia, a taxi-booking platform supporting 1,000+ users by building React Native for user and driver applications with React for admin panels, integrating real-time driver tracking, route mapping, ride management, notifications, in-app chat, and payment functionalities.
+ </li>
               <li>
-                Built and enhanced React.js and React Native applications, including user/driver apps and Admin panels with real-time location tracking, route mapping, ride management, notifications, in-app chat, payments, and role-based workflows.
-              </li>
+               Improved YouCab Tranvia's driver tracking performance by replacing frequent MongoDB location updates with Redis to reduce database load when multiple drivers were online. Used WebSockets to share live driver locations with users. During active rides, stored location updates in Redis every 60 seconds and saved the complete trip history to MongoDB after ride completion or cancellation for user safety. Reduced MongoDB write operations from 30 to 1 per 30-minute ride (96.67% reduction).
+     </li>
               <li>
-Developed Web3 applications with wallet creation, blockchain integration, NFT minting, buying, selling, renting, staking, cryptocurrency transactions, and smart-contract integration using React.js/Web3.
+Migrated a food delivery application from a monolithic backend to a microservices architecture, splitting 5 modules (Buyer, Product, Order, Seller, and Delivery) into 5 independent Node.js services with 5 dedicated MongoDB databases. Improved fault isolation, application reliability, and independent service development and scalability.
 
               </li>
               <li>
-             Optimized MongoDB queries using compound indexes, aggregation pipelines, and query analysis, reducing API latency by ~35% (~1 sec to ~650 ms).
-              </li>
-               <li>
-           Improved frontend performance using reusable components, lazy loading, and code splitting, reducing code duplication by 40%, bundle size by ~25–33%, and page-load time by up to 50%.
+            Reduced API latency by 35% (1,000 ms to 650 ms) through MongoDB query optimization, compound indexing, aggregation pipelines, and efficient pagination.
    </li>
                <li>
-           Led development teams of up to 10 developers, coordinating task allocation, technical implementation, code quality, and Agile/Scrum delivery.   </li>
+     Improved frontend performance across food delivery and NFT marketplace applications using React Hooks, reusable components, lazy loading, and code splitting, reducing code duplication by 40%, bundle size by 25–33%, and page load time by up to 50%. Developed Web3 wallet and NFT functionalities using React.js and Web3.js.   </li>
                <li>
-          Handled client calls, requirement analysis, feature discussions, demos, and feedback coordination across multiple implementations.
-    </li>
-                <li>
-       Developed automated unit and API tests using Jest and Supertest and supported CI/CD workflows and production deployments.
-    </li>
+       Developed secure REST APIs with JWT, RBAC, OAuth 2.0, request validation, and centralized error handling. 
+  </li>
+               <li>
+       Led teams of up to 10 developers, collaborated on CI/CD and AWS deployments with devops team, developed automated tests using Jest and Supertest, and provided production support across applications.
+   </li>
+              
             </ul>
           </div>
         </div>
