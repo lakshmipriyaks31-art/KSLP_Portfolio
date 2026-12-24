@@ -47,7 +47,7 @@ function App() {
           >
             <Linkedin size={18} />
           </a>
-          
+
           <button className="menub" onClick={() => setMenu(!menu)}>
             {menu ? <X /> : <Menu />}
           </button>
@@ -100,13 +100,13 @@ function App() {
             <i />
           </div>
           <pre>
-            {`const developer = {\n  experience: "4+ years",\n  focus: ["MERN", "Node.js", "React.js"],\n  leadership: "8–10 developers",\n  clients: "10+ implementations",\n  approach: "build · optimize · deliver"\n};`}
+            {`const developer = {\n  experience: "4+ years",\n  focus: ["MERN", "Node.js", "React.js"],\n  leadership: "up to 10 developers",\n  clients: "13+ implementations",\n  approach: "build · optimize · deliver"\n};`}
           </pre>
         </div>
       </section>
       <section className="stats">
         {[
-          ["4", "Years Experience"],
+          ["4+", "Years Experience"],
           ["Upto 10", "Developers Led"],
           ["13+", "Projects Delivered"],
           ["35%", "API Latency Reduction"],
@@ -126,16 +126,10 @@ function App() {
           </h2>
           <div className="copy">
             <p>
-             Senior Software Developer with 4+ years of experience in 
-             full-stack JavaScript development (MERN),specializing in React.js, 
-             React Native, Node.js, Express.js, and MongoDB.
+              Senior Software Developer with 4+ years of professional experience building Full-Stack JavaScript applications using React.js, React Native, Node.js, Express.js and MongoDB.
             </p>
             <p>
-              Delivered 13+ applications across NFT, crypto wallet, 
-              food delivery, and real-time taxi booking domains. 
-              Skilled in REST APIs, JWT, RBAC, MongoDB optimization, 
-              testing, CI/CD, Web3, and client collaboration. 
-              development teams of up to 10 developers across multi-client applications. 
+          Delivered 13+ applications across Youcab Tranvia taxi booking, food delivery, cryptocurrency wallets, NFT marketplaces. Experienced in REST API development, React state management, Redux, asynchronous programming, authentication and authorization, centralized error-handling in React and Nodejs, MongoDB query optimization, Redis caching, WebSockets, AWS deployments. Reduced API latency by 35%, improved frontend performance by up to 50%, and led teams of up to 10 developers.
             </p>
           </div>
         </div>
@@ -169,30 +163,30 @@ function App() {
             </div>
             <ul>
               <li>
-             Delivered 13+ full-stack applications across Youcab Tranvia taxi booking, Food delivery, decentralized wallets, and NFT marketplaces using JavaScript, React.js, React Native, Node.js, Express.js and MongoDB.
- </li>
+                Delivered 13+ full-stack applications across Youcab Tranvia taxi booking, Food delivery, decentralized wallets, and NFT marketplaces using JavaScript, React.js, React Native, Node.js, Express.js and MongoDB.
+              </li>
               <li>
-              Developed YouCab Tranvia, a taxi-booking platform supporting 1,000+ users by building React Native for user and driver applications with React for admin panels, integrating real-time driver tracking, route mapping, ride management, notifications, in-app chat, and payment functionalities.
- </li>
+                Developed YouCab Tranvia, a taxi-booking platform supporting 1,000+ users by building React Native for user and driver applications with React for admin panels, integrating real-time driver tracking, route mapping, ride management, notifications, in-app chat, and payment functionalities.
+              </li>
               <li>
-               Improved YouCab Tranvia's driver tracking performance by replacing frequent MongoDB location updates with Redis to reduce database load when multiple drivers were online. Used WebSockets to share live driver locations with users. During active rides, stored location updates in Redis every 60 seconds and saved the complete trip history to MongoDB after ride completion or cancellation for user safety. Reduced MongoDB write operations from 30 to 1 per 30-minute ride (96.67% reduction).
-     </li>
+                Improved YouCab Tranvia's driver tracking performance by replacing frequent MongoDB location updates with Redis to reduce database load when multiple drivers were online. Used WebSockets to share live driver locations with users. During active rides, stored location updates in Redis every 60 seconds and saved the complete trip history to MongoDB after ride completion or cancellation for user safety. Reduced MongoDB write operations from 30 to 1 per 30-minute ride (96.67% reduction).
+              </li>
               <li>
-Migrated a food delivery application from a monolithic backend to a microservices architecture, splitting 5 modules (Buyer, Product, Order, Seller, and Delivery) into 5 independent Node.js services with 5 dedicated MongoDB databases. Improved fault isolation, application reliability, and independent service development and scalability.
+                Migrated a food delivery application from a monolithic backend to a microservices architecture, splitting 5 modules (Buyer, Product, Order, Seller, and Delivery) into 5 independent Node.js services with 5 dedicated MongoDB databases. Improved fault isolation, application reliability, and independent service development and scalability.
 
               </li>
               <li>
-            Reduced API latency by 35% (1,000 ms to 650 ms) through MongoDB query optimization, compound indexing, aggregation pipelines, and efficient pagination.
-   </li>
-               <li>
-     Improved frontend performance across food delivery and NFT marketplace applications using React Hooks, reusable components, lazy loading, and code splitting, reducing code duplication by 40%, bundle size by 25–33%, and page load time by up to 50%. Developed Web3 wallet and NFT functionalities using React.js and Web3.js.   </li>
-               <li>
-       Developed secure REST APIs with JWT, RBAC, OAuth 2.0, request validation, and centralized error handling. 
-  </li>
-               <li>
-       Led teams of up to 10 developers, collaborated on CI/CD and AWS deployments with devops team, developed automated tests using Jest and Supertest, and provided production support across applications.
-   </li>
-              
+                Reduced API latency by 35% (1,000 ms to 650 ms) through MongoDB query optimization, compound indexing, aggregation pipelines, and efficient pagination.
+              </li>
+              <li>
+                Improved frontend performance across food delivery and NFT marketplace applications using React Hooks, reusable components, lazy loading, and code splitting, reducing code duplication by 40%, bundle size by 25–33%, and page load time by up to 50%. Developed Web3 wallet and NFT functionalities using React.js and Web3.js.   </li>
+              <li>
+                Developed secure REST APIs with JWT, RBAC, OAuth 2.0, request validation, and centralized error handling.
+              </li>
+              <li>
+                Led teams of up to 10 developers, collaborated on CI/CD and AWS deployments with devops team, developed automated tests using Jest and Supertest, and provided production support across applications.
+              </li>
+
             </ul>
           </div>
         </div>
@@ -203,13 +197,13 @@ Migrated a food delivery application from a monolithic backend to a microservice
               <h2>React Native Developer Trainee</h2>
               <h3>Dot Com Infoway Pvt. Ltd.</h3>
             </div>
-            <span>Oct 2020 – Nov 2020</span>
+            <span>Nov 2020 – Dec 2020</span>
           </div>
-           <ul>
-              <li>
-               Trained in React Native development, built UI components and basic features, performed testing, and gained hands-on exposure to mobile application development workflows.
-             </li>
-            </ul>
+          <ul>
+            <li>
+              Trained in React Native development, built UI components and basic features, performed testing, and gained hands-on exposure to mobile application development workflows.
+            </li>
+          </ul>
         </div>
       </section>
       <section id="projects" className="section muted">
